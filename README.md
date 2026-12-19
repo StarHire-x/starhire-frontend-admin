@@ -118,3 +118,11 @@ Ensure that the deployed admin portal can reach the deployed backend through bot
 
 - [StarHire Backend](https://github.com/StarHire-x/starhire-backend)
 - [StarHire Frontend Client](https://github.com/StarHire-x/starhire-frontend-client)
+
+
+## Documentation
+
+- [Frontend architecture](./docs/architecture.md)
+- [WebSocket and instant messaging](./docs/websocket.md)
+- [StarHire backend](https://github.com/StarHire-x/starhire-backend)
+- [StarHire client frontend](https://github.com/StarHire-x/starhire-frontend-client)
